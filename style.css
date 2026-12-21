@@ -188,3 +188,25 @@ body > .site-footer > a:last-child { margin: 0; }
 }
 .city-map-section:fullscreen .city-map-stage { flex: 1; min-height: 0; }
 .city-map-section:fullscreen #city-map { height: 100%; }
+
+.purpose-contact {
+  display: grid;
+  gap: .65rem;
+  min-width: 0;
+  justify-items: start;
+  margin-block: .75rem;
+}
+.purpose-contact-line { display: grid; gap: .1rem; }
+.purpose-contact-line > span {
+  color: var(--muted);
+  font-size: .875rem;
+}
+.purpose-contact a {
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+  overflow-wrap: anywhere;
+}
+.purpose-contact .secondary { margin: 0; min-height: 2.75rem; }
+.purpose-contact button[hidden], .purpose-contact-status:empty { display: none; }
+.purpose-contact-status { color: var(--muted); font-size: .875rem; }

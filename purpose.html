@@ -36,5 +36,27 @@
     </article>
   </div>
 </section>
-<section class="purpose-invitation" aria-labelledby="invitation-title"><div><p class="eyebrow">LET’S WORK TOGETHER</p><h2 id="invitation-title">Better information starts<br>with a conversation.</h2><p>Interested in water education, research, or a partnership? Get in touch with the Flowgreen team.</p></div><a class="primary" href="mailto:flowgreen704@gmail.com">Contact Flowgreen</a></section></main>
-<footer class="site-footer"><a class="brand" href="./">flowgreen</a><span>© 2026 Flowgreen</span><a href="purpose.html#team">Meet the team</a><a href="./#method">Sources &amp; methodology</a></footer></body></html>
+<section class="purpose-invitation" aria-labelledby="invitation-title"><div><p class="eyebrow">LET’S WORK TOGETHER</p><h2 id="invitation-title">Better information starts<br>with a conversation.</h2><p>Interested in water education, research, or a partnership? Get in touch with the Flowgreen team.</p></div><div class="purpose-contact" aria-label="Contact FlowGreen">
+  <div class="purpose-contact-line"><span>Email</span><a id="contact-email" href="mailto:flowgreen704@gmail.com">flowgreen704@gmail.com</a></div>
+  <div class="purpose-contact-line"><span>Instagram</span><a href="https://www.instagram.com/flo_wgreen/" target="_blank" rel="noopener noreferrer">@flo_wgreen</a></div>
+  <button type="button" id="copy-contact-email" class="secondary" hidden>Copy email</button>
+  <span id="contact-copy-status" class="purpose-contact-status" role="status"></span>
+</div></section></main>
+<footer class="site-footer"><a class="brand" href="./">flowgreen</a><span>© 2026 Flowgreen</span><a href="purpose.html#team">Meet the team</a><a href="./#method">Sources &amp; methodology</a></footer>
+<script>
+  const copyContactEmail = document.getElementById('copy-contact-email');
+  const contactCopyStatus = document.getElementById('contact-copy-status');
+  if (navigator.clipboard?.writeText) {
+    copyContactEmail.hidden = false;
+    copyContactEmail.addEventListener('click', async () => {
+      try {
+        const email = document.getElementById('contact-email').textContent;
+        await navigator.clipboard.writeText(email);
+        contactCopyStatus.textContent = 'Email copied.';
+      } catch {
+        contactCopyStatus.textContent = 'Select the email address above to copy it.';
+      }
+    });
+  }
+</script>
+</body></html>
