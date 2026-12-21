@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#224c3c">
+  <meta name="description" content="Play three Flowgreen games about the water cycle, watersheds, and drinking-water treatment.">
+  <title>Water Games — Flowgreen</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="games.js" defer></script>
+</head>
+<body class="purpose-page games-page">
+  <a class="skip-link" href="#games-main">Skip to content</a>
+  <header class="site-header"><a href="./" class="brand" aria-label="Flowgreen home"><svg viewBox="0 0 32 36" aria-hidden="true"><path d="M16 2C13 9 3 17 3 23a13 13 0 0 0 26 0C29 17 19 9 16 2Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 26c8 2 15-5 16-11-10 0-17 4-16 11Zm0 0 12-8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>flowgreen</a><nav aria-label="Main navigation"><a href="./#directory">Water records</a><a href="purpose.html">Purpose &amp; team</a><a class="nav-helper text-button" href="./?helper=1">Water Report Analyzer<span aria-hidden="true">↗</span></a><a href="games.html" class="active" aria-current="page">Water games</a></nav></header>
+  <main class="games-main" id="games-main">
+    <section class="games-intro" aria-labelledby="games-title">
+      <h1 id="games-title">Water <em>games.</em></h1>
+      <p>Follow a drop through the water cycle, protect a creek, or run a model water treatment plant.</p>
+    </section>
+    <section class="game-grid" aria-label="Choose a game">
+      <article><h2>Follow the Drop</h2><p>Guide a drop from a lake into the clouds and back to Earth.</p><button type="button" data-game="cycle">Play Follow the Drop</button></article>
+      <article><h2>Creek Rescue</h2><p>Choose what your neighborhood can do to keep pollution out of a creek.</p><button type="button" data-game="creek">Play Creek Rescue</button></article>
+      <article><h2>Treatment Lineup</h2><p>Put the steps of a model drinking-water plant in order.</p><button type="button" data-game="plant">Play Treatment Lineup</button></article>
+    </section>
+    <noscript><p>Turn on JavaScript to play the games.</p></noscript>
+    <section class="game-player" id="game-player" aria-labelledby="game-title" hidden>
+      <h2 id="game-title" tabindex="-1"></h2>
+      <p id="game-progress"></p>
+      <p id="game-prompt" tabindex="-1"></p>
+      <div id="game-choices" class="game-choices" role="group" aria-labelledby="game-prompt"></div>
+      <p id="game-feedback" role="status"></p>
+      <button type="button" id="game-next" hidden>Next</button>
+      <button type="button" id="game-replay" hidden>Play again</button>
+    </section>
+  </main>
+<footer class="site-footer"><a class="brand" href="./">flowgreen</a><span>© 2026 Flowgreen</span><a href="purpose.html#team">Meet the team</a><a href="./#method">Sources &amp; methodology</a></footer>
+</body>
+</html>
