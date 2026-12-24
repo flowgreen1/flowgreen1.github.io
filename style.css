@@ -210,3 +210,15 @@ body > .site-footer > a:last-child { margin: 0; }
 .purpose-contact .secondary { margin: 0; min-height: 2.75rem; }
 .purpose-contact button[hidden], .purpose-contact-status:empty { display: none; }
 .purpose-contact-status { color: var(--muted); font-size: .875rem; }
+
+.blog-page { padding: 2rem clamp(1.25rem, 5vw, 4rem) 4rem; }
+.blog-intro { display: block; border: 0; padding: 2rem 0; }
+.blog-intro h1 { margin: 0; font-size: clamp(2.75rem, 7vw, 5rem); }
+.blog-intro p { margin: .65rem 0 0; color: var(--muted); }
+.blog-post { max-width: 46rem; border-top: 1px solid var(--line); padding: 2rem 0; line-height: 1.65; }
+.blog-post time { color: var(--muted); font-size: .875rem; }
+.blog-post h2 { font-size: clamp(1.5rem, 4vw, 2.25rem); margin: .45rem 0; }
+.blog-post li { margin-block: .65rem; }
+.blog-post a, .city-pdf-link { text-decoration: underline; text-underline-offset: .17em; }
+.city-pdf-link { color: inherit; }
+.record a.view-report { display: inline-flex; align-items: center; justify-content: center; }
