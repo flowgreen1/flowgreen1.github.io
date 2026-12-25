@@ -29,12 +29,17 @@
 .game-choices[hidden]{display:none}
 
 .purpose-team .team-report {
-  margin-top: 1rem;
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  margin-inline-start: 0.85rem;
   border-inline-start: 2px solid currentColor;
   padding-inline-start: 0.85rem;
 }
 .purpose-team .team-report h4 {
-  margin: 0 0 0.25rem;
+  margin: 0;
   font-size: 1rem;
 }
 
